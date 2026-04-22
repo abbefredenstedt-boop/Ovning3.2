@@ -1,6 +1,8 @@
 package org.example;
 
 public class Hej {
-    public hej
+    public hej(){
+        
+    }
 
 }
