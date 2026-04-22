@@ -1,8 +1,8 @@
 package org.example;
 
 public class Hej {
-    public hej(){
-        
+    public void hej(){
+        //MAKE MEHOD
     }
 
 }
